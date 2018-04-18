@@ -19,3 +19,5 @@ Now, we must fight against riot itself, for Riot inject `<style>` section into t
 Happily, we could get it with adding a new feature as `styleManager.remove` since Riot keeps all the style texts by tag-name. See <https://github.com/riot/riot/blob/master/lib/browser/tag/styleManager.js#L36>
 
 Note that shadow DOM might be supported by Riot v4.
+
+-- Now, this issue is labeled as lower-priority even although I created my fork.
