@@ -35,3 +35,5 @@ wrapper.update({ disabled: false });
 
 expect(actives).to.have.length(3);
 ```
+
+As for find chain, `find()` of the return-value of `live()` is automatic by default, and never be manual.
